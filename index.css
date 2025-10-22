@@ -1,0 +1,56 @@
+.head{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.big-div{
+    display: flex;
+    justify-self: center;
+    gap: 15px;
+    
+    padding: 20px;
+}
+.card{
+    height: 150px;
+    width: 300px;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text{
+    display: flex;
+    gap: 15px;
+    align-content: center;
+    justify-self: center;
+    
+}
+
+.tag{
+    height: 150px;
+    width: 300px;
+    text-align: center;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rep{
+    display: flex;
+    justify-self: center;
+    gap: 50px;
+    padding: 5px;
+    justify-content: space-evenly;
+}
+.report{
+    height: 150px;
+    width: 300px;
+    border-radius: 20px;
+    justify-content: center;
+    background-color: #f2f2f2;
+    justify-content: space-evenly;
+    line-height: 15px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    font-size: 40px;
+}
